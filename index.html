@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Poonam Patil | Data Scientist Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f172a;
+color:white;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:#020617;
+position:sticky;
+top:0;
+z-index:100;
+}
+
+.logo{
+font-size:22px;
+font-weight:600;
+color:#38bdf8;
+}
+
+nav a{
+margin-left:25px;
+text-decoration:none;
+color:white;
+font-size:14px;
+}
+
+nav a:hover{
+color:#38bdf8;
+}
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:80px 8%;
+}
+
+.hero img{
+width:280px;
+border-radius:50%;
+border:5px solid #38bdf8;
+box-shadow:0 0 25px #38bdf8;
+}
+
+.hero-text h1{
+font-size:40px;
+margin-bottom:10px;
+}
+
+.hero-text h3{
+color:#38bdf8;
+margin-bottom:15px;
+}
+
+.hero-text p{
+max-width:500px;
+opacity:0.8;
+}
+
+.social{
+margin-top:20px;
+}
+
+.social a{
+margin-right:10px;
+text-decoration:none;
+padding:10px 18px;
+background:#38bdf8;
+color:black;
+border-radius:6px;
+font-size:14px;
+}
+
+.section{
+padding:70px 8%;
+}
+
+.section-title{
+font-size:28px;
+margin-bottom:40px;
+text-align:center;
+color:#38bdf8;
+}
+
+.skills{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+gap:20px;
+}
+
+.skill{
+background:#1e293b;
+padding:15px;
+text-align:center;
+border-radius:8px;
+transition:.3s;
+}
+
+.skill:hover{
+transform:translateY(-5px);
+background:#334155;
+}
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+}
+
+.project-card{
+background:#1e293b;
+border-radius:12px;
+padding:25px;
+transition:.4s;
+position:relative;
+overflow:hidden;
+}
+
+.project-card:hover{
+transform:translateY(-10px);
+box-shadow:0 10px 30px rgba(0,0,0,0.5);
+}
+
+.project-card h3{
+color:#38bdf8;
+margin-bottom:10px;
+}
+
+.project-card p{
+font-size:14px;
+opacity:.8;
+margin-bottom:20px;
+}
+
+.btn-group{
+display:flex;
+gap:10px;
+}
+
+.btn{
+padding:8px 15px;
+border-radius:6px;
+font-size:13px;
+text-decoration:none;
+}
+
+.source{
+background:#334155;
+color:white;
+}
+
+.demo{
+background:#38bdf8;
+color:black;
+font-weight:600;
+box-shadow:0 0 10px #38bdf8;
+}
+
+.demo:hover{
+background:#0ea5e9;
+}
+
+.experience{
+background:#1e293b;
+padding:25px;
+border-radius:10px;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#020617;
+margin-top:40px;
+}
+
+@media(max-width:900px){
+
+.hero{
+flex-direction:column-reverse;
+text-align:center;
+}
+
+.hero img{
+margin-bottom:30px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Poonam Patil</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#experience">Experience</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Poonam Patil</h1>
+<h3>Data Scientist | Python Developer</h3>
+
+<p>
+Data Science oriented Software Engineer with 3+ years of experience at Wipro Technologies.
+Skilled in Python, Machine Learning, Data Analysis and building predictive models.
+</p>
+
+<div class="social">
+
+<a href="https://github.com/poonamnilpatil1912" target="_blank">GitHub</a>
+
+<a href="https://www.linkedin.com/in/poonam-patil-python-developer/" target="_blank">LinkedIn</a>
+
+</div>
+
+</div>
+
+<img src="image.png">
+
+</section>
+
+<section id="skills" class="section">
+
+<h2 class="section-title">Technical Skills</h2>
+
+<div class="skills">
+
+<div class="skill">Python</div>
+<div class="skill">SQL</div>
+<div class="skill">Machine Learning</div>
+<div class="skill">Pandas</div>
+<div class="skill">NumPy</div>
+<div class="skill">Scikit-learn</div>
+<div class="skill">Flask</div>
+<div class="skill">Django</div>
+<div class="skill">MySQL</div>
+<div class="skill">EDA</div>
+<div class="skill">Data Visualization</div>
+
+</div>
+
+</section>
+
+<section id="projects" class="section">
+
+<h2 class="section-title">Projects</h2>
+
+<div class="projects">
+
+<div class="project-card">
+
+<h3>Energy Consumption Prediction</h3>
+
+<p>
+ML Regression model predicting energy consumption using temperature,
+humidity, occupancy and other environmental factors.
+</p>
+
+<div class="btn-group">
+
+<a class="btn source"
+href="https://github.com/poonamnilpatil1912/EnergyConsumption"
+target="_blank">Source Code</a>
+
+<a class="btn demo"
+href="https://poonampatil.pythonanywhere.com/"
+target="_blank">Live Demo</a>
+
+</div>
+
+</div>
+
+<div class="project-card">
+
+<h3>Breast Cancer Prediction</h3>
+
+<p>
+Machine learning classification model using Decision Tree to predict
+whether a patient has breast cancer.
+</p>
+
+<div class="btn-group">
+
+<a class="btn source"
+href="https://github.com/poonamnilpatil1912/BreastCancerPredictor"
+target="_blank">Source Code</a>
+
+<a class="btn demo"
+href="https://poonamnilpatil.pythonanywhere.com/"
+target="_blank">Live Demo</a>
+
+</div>
+
+</div>
+
+<div class="project-card">
+
+<h3>Gemini Style Transfer</h3>
+
+<p>
+Flask application integrated with Google Gemini API which generates
+image description and recommendations.
+</p>
+
+<div class="btn-group">
+
+<a class="btn source"
+href="https://github.com/poonamnilpatil1912/GeminiStyleTransfer"
+target="_blank">Source Code</a>
+
+<a class="btn demo"
+href="https://poonamnpatil.pythonanywhere.com/"
+target="_blank">Live Demo</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="experience" class="section">
+
+<h2 class="section-title">Professional Experience</h2>
+
+<div class="experience">
+
+<h3>Software Engineer – Wipro Technologies</h3>
+
+<p style="margin-top:10px;opacity:.8">
+
+• 3 Years experience developing Python applications
+• Data extraction, transformation and analysis using Python & SQL
+• Worked on application migration and upgrades
+• Collaborated with cross-functional teams in Agile environment
+
+</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Poonam Patil | Data Science Portfolio</p>
+
+</footer>
+
+</body>
+</html>
